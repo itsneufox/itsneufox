@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="490" viewBox="0 0 900 490" role="img" aria-labelledby="ttl desc">
 <title id="ttl">neufox: open.mp server boot log</title>
-<desc id="desc">An open.mp server console starting up. It loads neufox's components (2FA, Discord Bridge, Pawn Exec), the CamEditor filterscript and a gamemode called neufox, which prints: warehouse manager by day, developer by night; writes Pawn, TypeScript, JavaScript and C++; also made Brasil Truck n' Trailers, LongWayDrivers and Condomínio+. Then neufox joins the server and says to ping them about Pawn or server stuff, and that the shell game is rigged.</desc>
+<desc id="desc">An open.mp server console starting up. It loads neufox's components (2FA, Discord Bridge, Pawn Exec), the CamEditor filterscript and a gamemode called neufox, which prints: warehouse manager by day, developer by night; writes Pawn, TypeScript, JavaScript and C++; also made Brasil Truck n' Trailers, LongWayDrivers and Habitae. Then neufox joins the server and says to ping them about Pawn or server stuff, and that the shell game is rigged.</desc>
 <style>
   .bg { fill: #0d1117; }
   .bar { fill: #161b22; }
@@ -41,7 +41,7 @@
 <text class="l" x="22" y="262" xml:space="preserve" style="animation-delay:3.25s"><tspan class="t">[22:14:05] </tspan><tspan class="h">  neufox</tspan></text>
 <text class="l" x="22" y="283" xml:space="preserve" style="animation-delay:3.45s"><tspan class="t">[22:14:05] </tspan><tspan class="d">  warehouse manager by day, developer by night</tspan></text>
 <text class="l" x="22" y="304" xml:space="preserve" style="animation-delay:3.65s"><tspan class="t">[22:14:05] </tspan><tspan class="d">  writes pawn, typescript, javascript and c++</tspan></text>
-<text class="l" x="22" y="325" xml:space="preserve" style="animation-delay:3.85s"><tspan class="t">[22:14:05] </tspan><tspan class="d">  also made Brasil Truck n' Trailers, LongWayDrivers and Condomínio+</tspan></text>
+<text class="l" x="22" y="325" xml:space="preserve" style="animation-delay:3.85s"><tspan class="t">[22:14:05] </tspan><tspan class="d">  also made Brasil Truck n' Trailers, LongWayDrivers and Habitae</tspan></text>
 <text class="l" x="22" y="346" xml:space="preserve" style="animation-delay:4.45s"><tspan class="t">[22:14:05] </tspan><tspan class="g">Legacy Network started on port 7777</tspan></text>
 <text class="l" x="22" y="367" xml:space="preserve" style="animation-delay:5.35s"><tspan class="t">[22:14:06] </tspan><tspan class="m">[connection] incoming connection: 127.0.0.1:52341 id: 0</tspan></text>
 <text class="l" x="22" y="388" xml:space="preserve" style="animation-delay:5.55s"><tspan class="t">[22:14:06] </tspan><tspan class="y">[join] neufox has joined the server (0:127.0.0.1)</tspan></text>
